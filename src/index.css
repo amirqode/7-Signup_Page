@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "BYekan";
+  src: url("./assets/font/BYekan/BYekan+.ttf");
+}
+
+@theme{
+  --color-primaryPurple: #7214FF;
+  --color-primaryBlue: #32CAFD;
+
+  --font-primaryFont: "BYekan"
+}
+
+@layer components{
+  .dir-r{
+    direction: rtl;
+  }
+}
